@@ -36,7 +36,7 @@ Proof of Work Reward: 1 TAO per block, halving 26 times
 
 Proof of Stake reward: 4%
 
-Proof of Stake version: PoS 1.0?
+Proof of Stake version: PoS 2.0
 
 Minimum confirmations to begin staking: 100
 
