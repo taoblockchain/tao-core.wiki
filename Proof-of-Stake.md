@@ -17,6 +17,9 @@ There are several arguments against proof of stake, but as with other consensus 
 If one collects a significant number of tokens and split them into sufficient outputs they may be able to continuously mint blocks per their own protocol rules.  This is similar to "51% attack"
 #### History in Tao
 ### Long Range Attack
+### “Fake Stake” Attacks
+Tao isn't prone to "fake stake" attacks as a function of its specific design.  Vulnerability #1 relies upon the ability to cause the network to fork, which is a function of those PoS cryptocurrencies which have rapid block times. Vulnerability #2 is a function of PoS v3 networks and Tao is a PoS v2 network, which employs UTXO fracturing and retains the "chaintrust" score employed by PoS v1 networks.
+https://medium.com/@dsl_uiuc/fake-stake-attacks-on-chain-based-proof-of-stake-cryptocurrencies-b8b05723f806
 ### Quantum Computers
 #### Block Emission
 #### Elliptic Curve Cryptography
