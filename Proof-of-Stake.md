@@ -16,6 +16,7 @@ There are several arguments against proof of stake, but as with other consensus 
 ### Short Range Attack
 If one collects a significant number of tokens and split them into sufficient outputs they may be able to continuously mint blocks per their own protocol rules.  This is similar to "51% attack"
 #### History in Tao
+Tao suffered a short range attack within the first 120 days of operation, where an exchange which listed Tao attempted to gain economic superiority over the network after a community planned hard fork was executed. The exchange did not update their nodes even when given ample notice, and when the hard fork activated the exchange was split from the network as the exchange was staking user tokens (without compensating them).  A short battle then ensued between two exchanges for economic superiority and the ability to declare the "real Tao."  In the end, the offending exchange was forced to leave the Tao network as their chain did not gain consensus, which forced losses on their users.
 ### Long Range Attack
 ### “Fake Stake” Attacks
 Tao isn't prone to "fake stake" attacks as a function of its specific design.  Vulnerability #1 relies upon the ability to cause the network to fork, which is a function of those PoS cryptocurrencies which have rapid block times. Vulnerability #2 is a function of PoS v3 networks and Tao is a PoS v2 network, which employs UTXO fracturing and retains the "chaintrust" score employed by PoS v1 networks.
