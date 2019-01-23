@@ -3,6 +3,7 @@ An encapsulated address is a smart contract which is designed to obscure the rec
 An encapsulated address consists of a scan key and optional spend keys. A single spend key is useful for wallets that don’t wish to decrypt constantly to check for received payments which can compromise security. The scan key allows wallets to check for received payments but not redeem the secret key.
 
 `1. Generate two private random numbers with a lenght of 32 bytes (aka. secure random numbers)`
+
 `2. One will be declared as spend secret and the other as scan secret`
 
 `SCAN_PUBKEY (Q) = SCAN_SECRET (d) * G`
