@@ -10,7 +10,7 @@ As a result of the dynamics of the proof computation smaller amounts of tokens m
 A cryptocurrency operates by grouping your coins by the transactions in which you received them, called "outputs." 
  If a user elects to attempt to solve the proof to win a block the client software will select outputs which have not moved in more than 72 hours.  
 
-Tokens accrue interest even if they are not actively being used to compute proofs.  Tokens which are left dormant for five years will be due five years of interest and shall have a significant weight.
+Tokens accrue interest even if they are not actively being used to compute proofs.  For example, tokens which are left dormant for five years will be due five years of interest and shall have a significant weight.
 ## Arguments Against
 There are several arguments against proof of stake, but as with other consensus mechanisms such possible events may be avoided with the diligence of those who use and maintain the network.
 ### Short Range Attack
